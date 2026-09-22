@@ -52,9 +52,13 @@ I enjoy turning confusing, real-life problems into clean digital products. My wo
 
 ## 🔥 Flagship mission
 
-<a href="https://github.com/abdul-saboor-dev/DAE2UNI-Pathway">
-  <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=abdul-saboor-dev&repo=DAE2UNI-Pathway&theme=tokyonight&hide_border=true&border_radius=12" alt="DAE2UNI Pathway repository" />
-</a>
+<div align="center">
+
+![Status](https://img.shields.io/badge/STATUS-ACTIVE%20DEVELOPMENT-22C55E?style=for-the-badge)
+![FYP](https://img.shields.io/badge/FINAL%20YEAR%20PROJECT-APPROVED-8B5CF6?style=for-the-badge)
+![Scope](https://img.shields.io/badge/SCOPE-PUNJAB%20DAE%20CIT-0891B2?style=for-the-badge)
+
+</div>
 
 **DAE2UNI Pathway** is a Punjab-focused university discovery and admission guidance platform for DAE CIT students. It is being built as my final-year project with React, Node.js, Express, MongoDB, JWT, and a source-verification-first approach.
 
@@ -103,12 +107,12 @@ Planned product areas include university discovery, DAE-specific eligibility rul
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=abdul-saboor-dev&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12&rank_icon=github" alt="Abdul Saboor GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdul-saboor-dev&layout=compact&theme=tokyonight&hide_border=true&border_radius=12&langs_count=8" alt="Most used languages" />
+<img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abdul-saboor-dev&theme=tokyonight" alt="Abdul Saboor contribution profile" />
 
-<img width="72%" src="https://streak-stats.demolab.com?user=abdul-saboor-dev&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub contribution streak" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abdul-saboor-dev&theme=tokyonight" alt="Abdul Saboor GitHub statistics" />
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abdul-saboor-dev&theme=tokyonight" alt="Top languages by repository" />
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=abdul-saboor-dev&theme=tokyo-night&hide_border=true&radius=12&area=true" alt="Contribution activity graph" />
+<sub>Live metrics update automatically as I build and contribute.</sub>
 
 </div>
 
