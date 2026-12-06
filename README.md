@@ -1,158 +1,103 @@
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0f766e,100:0891b2&height=220&section=header&text=ABDUL%20SABOOR&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Building%20useful%20software%20from%20real-world%20problems&descAlignY=58&descSize=17" alt="Abdul Saboor header" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=22D3EE&center=true&vCenter=true&width=820&lines=DAE+CIT+Student+%26+Full-Stack+Developer;Frontend-focused+MERN+Builder;UI%2FUX-minded+Problem+Solver;From+Bhakkar%2C+building+for+bigger+impact" alt="Typing introduction" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/identity/masthead-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/identity/masthead-light.svg" />
+  <img src="./assets/identity/masthead-light.svg" alt="Abdul Saboor, Full-Stack MERN and Creative Developer in Bhakkar, Pakistan. Full-stack MERN products and expressive web interfaces." width="100%" />
+</picture>
 
 <br />
 
-<a href="https://abdulsaboor-dev.netlify.app"><img src="https://img.shields.io/badge/Portfolio-Visit%20My%20Work-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:abdulsaboor9825211@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Connect-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://github.com/abdul-saboor-dev?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore%20My%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" /></a>
+I am a Computer Information Technology student at **Government College of Technology, Bhakkar**, working across full-stack MERN engineering and creative frontend development. I build practical web software grounded in reliable backend logic, thoughtful typography, and accessible interaction.
 
-<img src="https://komarev.com/ghpvc/?username=abdul-saboor-dev&label=PROFILE+VIEWS&color=0891b2&style=flat-square" alt="Profile views" />
+**[Portfolio](https://abdulsaboor.is-a.dev/)** · **[Email](mailto:abdulsaboor9825211@gmail.com)** · **[Repositories](https://github.com/abdul-saboor-dev?tab=repositories)**
 
-</div>
+---
 
-## 👨‍💻 Abdul Saboor, decoded
+### Capabilities
 
-I'm a **DAE Computer Information Technology student** at **Government College of Technology, Bhakkar** and a frontend-focused full-stack developer from Punjab, Pakistan.
+- **Full-Stack MERN** · MongoDB, Mongoose, Express.js, React, Node.js, REST APIs, JWT authentication, and Zod validation.
+- **Frontend & Creative** · React 19, Vite, JavaScript, HTML5, CSS3, Tailwind CSS, Bootstrap, React Router, Axios, GSAP, ScrollTrigger, and HTML5 Canvas.
+- **Content & Workflow** · Sanity Studio, Sanity Content Lake, GROQ, Git, GitHub, Vercel, Postman, Playwright, ESLint, and Prettier.
 
-I enjoy turning confusing, real-life problems into clean digital products. My work spans responsive interfaces, MERN applications, authentication, databases, deployment, UI/UX, and collaborative development. Right now, my biggest mission is **DAE2UNI Pathway**—my approved final-year project designed to make university admissions clearer for DAE CIT students.
+---
 
-> I don't just want to write code. I want to build tools that make complicated journeys simpler.
+### Selected Work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<a href="https://abdulsaboor.is-a.dev/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/portfolio-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects/portfolio-light.svg" />
+    <img src="./assets/projects/portfolio-light.svg" alt="01 Portfolio: Creative Engineering and Content Architecture with React 19, Vite, GSAP, Sanity CMS, and Zod" width="100%" />
+  </picture>
+</a>
 
-### 🚀 What I build
+**Portfolio** brings together an eleven-glyph kinetic identity, reversible native-scroll GSAP scenes, and a headless Sanity content layer validated with Zod schemas, local fallbacks, an integrated CV viewer, and reduced-motion document layouts.
 
-- Full-stack web applications
-- Responsive, accessible interfaces
-- REST APIs and MongoDB systems
-- Authentication and role-based flows
-- Student-focused digital products
-- UI/UX prototypes and design systems
+**[Live experience](https://abdulsaboor.is-a.dev/)** · **[Source code](https://github.com/abdul-saboor-dev/Portfolio)** · **[Technical handbook](https://github.com/abdul-saboor-dev/Portfolio/blob/main/docs/Portfolio_Universal_Technical_Handbook.pdf)**
 
-</td>
-<td width="50%" valign="top">
+<br />
 
-### 🎯 What drives me
+<a href="https://dae2uni-pathway.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/dae2uni-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects/dae2uni-light.svg" />
+    <img src="./assets/projects/dae2uni-light.svg" alt="02 DAE2UNI Pathway: Education Technology and MERN application with React, Tailwind CSS, Express, MongoDB, and JWT" width="100%" />
+  </picture>
+</a>
 
-- Solving problems I have faced myself
-- Learning by building real products
-- Making education pathways accessible
-- Growing from web development toward data science
-- Collaborating, debugging, and shipping
+**DAE2UNI Pathway** is my approved DAE CIT final-year project for diploma students navigating university admissions in Punjab. The implemented MERN foundation covers student authentication, profile onboarding, a verified public university and program catalogue, and administrator management, while eligibility evaluation, merit calculation, and application tracking remain in active development.
 
-</td>
-</tr>
-</table>
+**[Live project](https://dae2uni-pathway.vercel.app/)** · **[Source code](https://github.com/abdul-saboor-dev/DAE2UNI-Pathway)**
 
-## 🔥 Flagship mission
+<br />
 
-<div align="center">
+<a href="https://farewell-seat-system.vercel.app/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/projects/farewell-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/projects/farewell-light.svg" />
+    <img src="./assets/projects/farewell-light.svg" alt="03 Farewell Seat System: Reservation Logic and Backend Integrity with Node.js, Express, MongoDB, Email OTP, and JWT" width="100%" />
+  </picture>
+</a>
 
-![Status](https://img.shields.io/badge/STATUS-ACTIVE%20DEVELOPMENT-22C55E?style=for-the-badge)
-![FYP](https://img.shields.io/badge/FINAL%20YEAR%20PROJECT-APPROVED-8B5CF6?style=for-the-badge)
-![Scope](https://img.shields.io/badge/SCOPE-PUNJAB%20DAE%20CIT-0891B2?style=for-the-badge)
+**Farewell Seat System** coordinates event seating through 6-digit email OTP verification, JWT sessions, live room availability, and admin controls. Atomic booking checks enforce one seat per student and prevent double-reservations under concurrent requests.
 
-</div>
+**[Live project](https://farewell-seat-system.vercel.app/)** · **[Source code](https://github.com/abdul-saboor-dev/farewell-seat-system)**
 
-**DAE2UNI Pathway** is a Punjab-focused university discovery and admission guidance platform for DAE CIT students. It is being built as my final-year project with React, Node.js, Express, MongoDB, JWT, and a source-verification-first approach.
+<br />
 
-Planned product areas include university discovery, DAE-specific eligibility rules, dynamic merit calculation, entry-test guidance, deadlines, document checklists, preparation resources, and application tracking.
+#### 04 · Interactive Portrait Showcase
 
-## 🧩 Featured work
+A 340-frame cursor-tracking portrait experiment built with React 19, Vite, and HTML5 Canvas, using exponential pointer smoothing and breadth-first radial preloading.
 
-| Project | What it demonstrates | Stack / Role |
-|---|---|---|
-| [DAE2UNI Pathway](https://github.com/abdul-saboor-dev/DAE2UNI-Pathway) | A focused admission platform built around a real problem faced by DAE students | React, Vite, Tailwind, Node.js, Express, MongoDB |
-| [Farewell Seat System](https://github.com/abdul-saboor-dev/farewell-seat-system) | Email OTP access, one-seat-per-account reservation, live availability, and admin controls | Node.js, Express, MongoDB, JavaScript |
-| [Quiz App](https://github.com/abdul-saboor-dev/quiz-app) | Subject/chapter-based MCQ experience with a database-backed question system | HTML, CSS, JavaScript, Node.js, MongoDB |
-| [Portfolio](https://github.com/abdul-saboor-dev/Portfolio) | My personal brand, projects, skills, responsive design, and contact experience | HTML, CSS, JavaScript |
-| [GCT Bhakkar Website](https://github.com/abdul-saboor-dev/gct-bhakkar-website-design) | Team contribution to the college website, including the hero experience and visual sections | Bootstrap, HTML, CSS, JavaScript |
-| [College Timetable](https://github.com/abdul-saboor-dev/college-timetable) | A frontend for organizing and presenting college timetable information | JavaScript, responsive UI |
+**[Live experiment](https://interactive-portrait-showcase.vercel.app/)** · **[Source code](https://github.com/abdul-saboor-dev/interactive-portrait-showcase)**
 
-<div align="center">
+#### Archive
 
-<a href="https://farewell-seat-system.vercel.app/"><img src="https://img.shields.io/badge/Live-Farewell%20Seat%20System-22C55E?style=flat-square&logo=vercel&logoColor=white" alt="Farewell Seat System live" /></a>
-<a href="https://abdulsaboor-dev.netlify.app/"><img src="https://img.shields.io/badge/Live-Personal%20Portfolio-00C7B7?style=flat-square&logo=netlify&logoColor=white" alt="Portfolio live" /></a>
-<a href="https://gctbhakkar.edu.pk/"><img src="https://img.shields.io/badge/Live-GCT%20Bhakkar%20Website-800000?style=flat-square&logo=googlechrome&logoColor=white" alt="GCT Bhakkar website" /></a>
+- **[Quiz App](https://github.com/abdul-saboor-dev/quiz-app)** · Subject and chapter-based MCQ web application backed by a MongoDB question store (HTML, CSS, JavaScript, Node.js, MongoDB)
+- **[Portfolio Legacy](https://github.com/abdul-saboor-dev/portfolio-legacy)** · Earlier personal portfolio built while exploring responsive layouts and motion (HTML, CSS, JavaScript) · [Live](https://abdulsaboor-dev.netlify.app/)
+- **[College Timetable](https://github.com/abdul-saboor-dev/college-timetable)** · Responsive frontend interface for organizing academic timetable schedules (JavaScript, Responsive UI)
 
-</div>
+---
 
-## 🛠️ Technology constellation
+### Engineering Approach
 
-<div align="center">
+Every product begins with verified domain rules, schema validation, role-based access control, and atomic database operations where state integrity matters. On the frontend, editable content stays decoupled from motion and presentation logic behind deterministic fallbacks and accessible reduced-motion layouts.
 
-<img src="https://skillicons.dev/icons?i=html,css,js,react,vite,tailwind,bootstrap,nodejs,express,mongodb,git,github,figma,cpp,python,vscode&perline=8" alt="Technology stack" />
+---
 
-</div>
+### Education
 
-### Core toolkit
+**Government College of Technology, Bhakkar** · Diploma of Associate Engineering in Computer Information Technology (2024 to 2027, Final Year, In Progress)
 
-<div align="center">
+Core study spans programming, web development, databases, operating systems, networking, digital logic, and UI/UX. Currently advancing **DAE2UNI Pathway** across eligibility and merit workflows, strengthening full-stack MERN architecture and Playwright verification, and preparing for higher education in Computer Science / Data Science.
 
-![Frontend](https://img.shields.io/badge/Frontend-React%20%7C%20JavaScript%20%7C%20Tailwind%20%7C%20Bootstrap-0EA5E9?style=for-the-badge)
-![Backend](https://img.shields.io/badge/Backend-Node.js%20%7C%20Express%20%7C%20REST-22C55E?style=for-the-badge)
-![Database](https://img.shields.io/badge/Database-MongoDB%20%7C%20Mongoose-16A34A?style=for-the-badge)
-![Design](https://img.shields.io/badge/Design-Figma%20%7C%20UI%2FUX-A855F7?style=for-the-badge)
-![Workflow](https://img.shields.io/badge/Workflow-Git%20%7C%20GitHub%20%7C%20Postman-F97316?style=for-the-badge)
+---
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/identity/closing-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/identity/closing-light.svg" />
+  <img src="./assets/identity/closing-light.svg" alt="Good ideas need people. Open to full-stack MERN internships and thoughtful software collaborations. Abdul Saboor, Bhakkar, Pakistan." width="100%" />
+</picture>
 
-## 📈 GitHub signal
+<br />
 
-<div align="center">
-
-<img width="96%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=abdul-saboor-dev&theme=tokyonight" alt="Abdul Saboor contribution profile" />
-
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=abdul-saboor-dev&theme=tokyonight" alt="Abdul Saboor GitHub statistics" />
-<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=abdul-saboor-dev&theme=tokyonight" alt="Top languages by repository" />
-
-<sub>Live metrics update automatically as I build and contribute.</sub>
-
-</div>
-
-## 🧭 Current trajectory
-
-- 🏗️ **Building:** DAE2UNI Pathway, one carefully verified module at a time
-- 📚 **Strengthening:** React architecture, secure Express APIs, MongoDB modeling, and deployment
-- 🎨 **Improving:** UI/UX thinking, accessibility, and responsive product design
-- 🎓 **Preparing for:** A future bachelor's path in Data Science / Computer Science
-- 🤝 **Open to:** Internships, collaboration, constructive feedback, and meaningful student-tech projects
-
-## 🧠 Experience and learning
-
-- **Full-Stack Development Intern — CodeAlpha**  
-  Worked through practical web-development tasks and strengthened end-to-end development habits.
-
-- **MERN Stack Development — Hunarmand Punjab**  
-  Built and reviewed a role-based learning-management-system concept covering courses, quizzes, progress, and analytics.
-
-- **DAE CIT — Government College of Technology, Bhakkar**  
-  Building foundations across programming, web development, databases, operating systems, networking, digital logic, and UI/UX.
-
-## 💡 Principles I code by
-
-1. Understand the user before designing the screen.
-2. Keep data and claims verifiable.
-3. Build security into the flow, not as an afterthought.
-4. Make the interface feel simple even when the system is complex.
-5. Learn in public, document the process, and improve continuously.
-
-## 🤝 Let's build something useful
-
-I'm especially interested in student platforms, education technology, full-stack web products, dashboards, and tools that make information easier to act on.
-
-<div align="center">
-
-<a href="mailto:abdulsaboor9825211@gmail.com"><img src="https://img.shields.io/badge/Start%20a%20Conversation-Email%20Me-0891B2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Abdul Saboor" /></a>
-
-<br /><br />
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891b2,50:0f766e,100:020617&height=120&section=footer" width="100%" alt="Footer wave" />
-
-</div>
+**[abdulsaboor9825211@gmail.com](mailto:abdulsaboor9825211@gmail.com)** · **[abdulsaboor.is-a.dev](https://abdulsaboor.is-a.dev/)** · **[GitHub](https://github.com/abdul-saboor-dev)**
